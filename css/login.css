@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+    background-color: rgb(41, 41, 41);
+    height: 100vh;
+}
+
+@font-face {
+    font-family: persian;
+    src: url(../Fonts/persian.woff2);
+}
+
+* {
+    font-family: persian;
+}
+
+.login {
+    background-color: rgb(26, 26, 209);
+    border: 1px black solid;
+    padding: 1em;
+    border-radius: 0.5em;
+    width: 250px;
+    box-shadow: 0 0 10px rgb(0, 0, 0);
+    position: relative;
+    right: 50%;
+    top: 50%;
+    transform: translate(50%, -50%);
+}
+
+.login input {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 1.8em 0;
+    padding: 0.5em;
+    border-radius: 0.6em;
+    border: 1px solid black;
+    box-shadow: 0 0 10px rgb(196, 195, 195) inset;
+
+}
+
+.login input:focus {
+    outline: none;
+    box-shadow: 0 0 10px rgb(0, 0, 117);
+}
+.login button{
+    background-color:rgb(61, 61, 255) ;
+    padding: 0.5em;
+    width: 100%;
+    color: white;
+    border-radius: 0.7em;
+}
